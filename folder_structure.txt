@@ -1,0 +1,45 @@
+DScam/
+│
+├── src/main/java/com/dscam/
+│   │
+│   ├── DScamApplication.java
+│   │
+│   ├── controller/
+│   │   ├── ScanController.java
+│   │   └── DashboardController.java
+│   │
+│   ├── service/
+│   │   ├── ScamDetectionService.java
+│   │   ├── GeminiService.java
+│   │   ├── RiskScoringService.java
+│   │   └── TextPreprocessingService.java
+│   │
+│   ├── ml/
+│   │   ├── ModelTrainer.java
+│   │   ├── ScamClassifier.java
+│   │   └── ModelEvaluator.java
+│   │
+│   ├── model/
+│   │   ├── ScanRequest.java
+│   │   ├── ScanResult.java
+│   │   └── RiskIndicator.java
+│   │
+│   └── repository/
+│       └── ScanRepository.java
+│
+├── src/main/resources/
+│   ├── templates/
+│   │   ├── index.html
+│   │   ├── result.html
+│   │   └── dashboard.html
+│   │
+│   └── application.properties
+│
+├── datasets/
+│   └── SMSSpamCollection
+│
+├── models/
+│   └── dscam-model.ser
+│
+├── README.md
+└── pom.xml
