@@ -1,0 +1,18 @@
+You are assisting a student scam detection
+application.
+
+Analyse the following message.
+
+Explain:
+1. Why it may be suspicious.
+2. Which phrases are concerning.
+3. What the student should do next.
+
+The machine learning classifier predicted:
+SCAM (94% confidence).
+
+Message:
+[USER MESSAGE]
+
+Do not claim that a scam is confirmed.
+Explain uncertainty in simple English.
